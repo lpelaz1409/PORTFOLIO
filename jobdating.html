@@ -4,36 +4,43 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>My Job Dating — Identité visuelle & supports de communication</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./projet.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <div class="cursor" id="cursor"></div>
 
     <!-- NAV -->
     <nav>
-      <a href="./index.html" class="nav-logo">LP</a>
-      <ul class="nav-links">
-        <li><a href="./index.html#about">À propos</a></li>
-        <li><a href="./index.html#skills">Compétences</a></li>
-        <li><a href="./index.html#projects">Projets</a></li>
-      </ul>
-      <a href="./index.html#contact" class="nav-cta">Contact</a>
+      <a href="./index.html" class="nav-logo" aria-label="Laura Pelaz, accueil">LP</a>
+      <button class="nav-menu" id="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span class="nav-menu-label">Menu</span><span class="nav-plus"></span>
+      </button>
     </nav>
+    <div class="menu" id="menu" inert>
+      <ul class="menu-liens">
+        <li><a href="./index.html#projects">Projets</a></li>
+        <li><a href="./index.html#skills">Compétences</a></li>
+        <li><a href="./index.html#about">À propos</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+      </ul>
+      <div class="menu-bas">
+        <a href="mailto:laura.pelaz74@gmail.com">laura.pelaz74@gmail.com</a>
+        <a href="tel:+33768268980">07.68.26.89.80</a>
+        <span>Haute-Savoie (74)</span>
+      </div>
+    </div>
 
     <!-- ① HERO BANNIÈRE -->
     <section class="projet-hero">
       <div class="projet-hero-img">
-        <img src="./jobdating/MOCKUP_AFFICHE.png" alt="My Job Dating" />
+        <img src="./img/jobdating-affiche.jpg" width="2000" height="1125" alt="My Job Dating" />
         <div class="projet-hero-gradient"></div>
       </div>
       <div class="projet-hero-content">
         <div class="projet-hero-eyebrow">
-          <span class="dot"></span>
           <span>Identité visuelle · Communication</span>
         </div>
         <h1 class="projet-hero-title">My Job Dating</h1>
@@ -150,34 +157,34 @@
       <div class="projet-gallery">
         <div class="gallery-item">
           <img
-            src="./jobdating/mockup_jobdating@3x.png"
+            src="./img/jobdating-mockup.jpg" width="1436" height="2000"
             alt="My Job Dating — Mockup"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./jobdating/MOCKUP_AFFICHE_JOB.png"
+            src="./img/jobdating-affiche.jpg" width="2000" height="1125"
             alt="My Job Dating — Affiche"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./jobdating/MOCKUP_JOBDATING.png"
+            src="./img/jobdating-supports.jpg" width="2000" height="1500"
             alt="My Job Dating — Supports"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./jobdating/MOCKUP_TOTEBAG.png"
+            src="./img/jobdating-totebag.jpg" width="2000" height="1333"
             alt="My Job Dating — Tote bag"
           />
         </div>
         <div class="gallery-item">
-          <img src="./jobdating/MOCKUP_TASSE.png" alt="My Job Dating — Tasse" />
+          <img src="./img/jobdating-tasse.jpg" width="2000" height="1390" alt="My Job Dating — Tasse" />
         </div>
         <div class="gallery-item">
           <img
-            src="./jobdating/MOCKUP_STIKERS.png"
+            src="./img/jobdating-stickers.jpg" width="2000" height="1500"
             alt="My Job Dating — Stickers"
           />
         </div>
@@ -187,7 +194,6 @@
       <div class="projet-info">
         <div class="projet-info-inner">
           <div class="info-eyebrow">
-            <span class="info-dot"></span>
             <span>Projet école</span>
           </div>
 
@@ -201,8 +207,6 @@
             <span class="info-tag">Communication</span>
             <span class="info-tag">Suite Adobe</span>
           </div>
-
-          <div class="info-divider"></div>
 
           <div class="info-block">
             <div class="info-block-label">Le projet</div>
@@ -235,8 +239,6 @@
             </p>
           </div>
 
-          <div class="info-divider"></div>
-
           <div class="info-specs">
             <div class="info-spec-row">
               <span class="spec-label">Contexte</span>
@@ -263,8 +265,6 @@
             </div>
           </div>
 
-          <div class="info-divider"></div>
-
           <a href="./index.html#projects" class="info-back">
             ← Retour aux projets
           </a>
@@ -272,18 +272,25 @@
       </div>
     </div>
 
+    <!-- PROJET SUIVANT -->
+    <a href="./frangines.html" class="projet-suivant sombre">
+      <div><span class="label">Projet suivant</span><strong>Les Frangines</strong></div>
+      <img src="./img/frangines-affiche.jpg" alt="" width="2000" height="1333" loading="lazy" />
+    </a>
+
     <!-- FOOTER -->
     <footer>
       <div class="footer-logo">Laura <span>Pelaz</span></div>
       <div class="footer-links">
-        <a href="./index.html#about">À propos</a>
-        <a href="./index.html#skills">Compétences</a>
         <a href="./index.html#projects">Projets</a>
+        <a href="./index.html#skills">Compétences</a>
+        <a href="./index.html#about">À propos</a>
         <a href="./index.html#contact">Contact</a>
       </div>
-      <div class="footer-copy">© My Digital School Annecy</div>
+      <div class="label">Designer Graphique &amp; Web</div>
+      <div class="label">© My Digital School Annecy</div>
     </footer>
 
-    <script src="./projet.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>

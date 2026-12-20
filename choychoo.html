@@ -4,32 +4,40 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Choychoo — Refonte identité de marque</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./projet.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <div class="cursor" id="cursor"></div>
 
     <!-- NAV -->
     <nav>
-      <a href="./index.html" class="nav-logo">LP</a>
-      <ul class="nav-links">
-        <li><a href="./index.html#about">À propos</a></li>
-        <li><a href="./index.html#skills">Compétences</a></li>
-        <li><a href="./index.html#projects">Projets</a></li>
-      </ul>
-      <a href="./index.html#contact" class="nav-cta">Contact</a>
+      <a href="./index.html" class="nav-logo" aria-label="Laura Pelaz, accueil">LP</a>
+      <button class="nav-menu" id="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span class="nav-menu-label">Menu</span><span class="nav-plus"></span>
+      </button>
     </nav>
+    <div class="menu" id="menu" inert>
+      <ul class="menu-liens">
+        <li><a href="./index.html#projects">Projets</a></li>
+        <li><a href="./index.html#skills">Compétences</a></li>
+        <li><a href="./index.html#about">À propos</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+      </ul>
+      <div class="menu-bas">
+        <a href="mailto:laura.pelaz74@gmail.com">laura.pelaz74@gmail.com</a>
+        <a href="tel:+33768268980">07.68.26.89.80</a>
+        <span>Haute-Savoie (74)</span>
+      </div>
+    </div>
 
     <!-- ① HERO BANNIÈRE -->
     <section class="projet-hero">
       <div class="projet-hero-img">
         <img
-          src="./choychoo/Plan de travail 68@3x-100.jpg"
+          src="./img/choychoo-motif.jpg" width="1044" height="725"
           alt="Choychoo"
           style="transform: scale(1.2); transform-origin: center center"
         />
@@ -37,7 +45,6 @@
       </div>
       <div class="projet-hero-content">
         <div class="projet-hero-eyebrow">
-          <span class="dot"></span>
           <span>Branding · Identité de marque</span>
         </div>
         <h1 class="projet-hero-title">Choychoo</h1>
@@ -154,19 +161,19 @@
       <div class="projet-gallery">
         <div class="gallery-item">
           <img
-            src="./choychoo/Mockup_CARTE_CHOO'SE.png"
+            src="./img/choychoo-carte.jpg" width="2000" height="1500"
             alt="Choychoo — Carte"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./choychoo/Mockup_CANDLE_CHOO'SE.png"
+            src="./img/choychoo-bougie.jpg" width="2000" height="1500"
             alt="Choychoo — Bougie"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./choychoo/Mockup_TAMPON_CHOO'SE.png"
+            src="./img/choychoo-tampon.jpg" width="2000" height="1500"
             alt="Choychoo — Tampon"
           />
         </div>
@@ -176,7 +183,6 @@
       <div class="projet-info">
         <div class="projet-info-inner">
           <div class="info-eyebrow">
-            <span class="info-dot"></span>
             <span>Projet client</span>
           </div>
 
@@ -188,8 +194,6 @@
             <span class="info-tag">Identité visuelle</span>
             <span class="info-tag">Illustrator</span>
           </div>
-
-          <div class="info-divider"></div>
 
           <div class="info-block">
             <div class="info-block-label">Le projet</div>
@@ -223,8 +227,6 @@
             </p>
           </div>
 
-          <div class="info-divider"></div>
-
           <div class="info-specs">
             <div class="info-spec-row">
               <span class="spec-label">Client</span>
@@ -244,8 +246,6 @@
             </div>
           </div>
 
-          <div class="info-divider"></div>
-
           <a href="./index.html#projects" class="info-back">
             ← Retour aux projets
           </a>
@@ -253,18 +253,25 @@
       </div>
     </div>
 
+    <!-- PROJET SUIVANT -->
+    <a href="./jobdating.html" class="projet-suivant sombre">
+      <div><span class="label">Projet suivant</span><strong>My Job Dating</strong></div>
+      <img src="./img/jobdating-affiche.jpg" alt="" width="2000" height="1125" loading="lazy" />
+    </a>
+
     <!-- FOOTER -->
     <footer>
       <div class="footer-logo">Laura <span>Pelaz</span></div>
       <div class="footer-links">
-        <a href="./index.html#about">À propos</a>
-        <a href="./index.html#skills">Compétences</a>
         <a href="./index.html#projects">Projets</a>
+        <a href="./index.html#skills">Compétences</a>
+        <a href="./index.html#about">À propos</a>
         <a href="./index.html#contact">Contact</a>
       </div>
-      <div class="footer-copy">© My Digital School Annecy</div>
+      <div class="label">Designer Graphique &amp; Web</div>
+      <div class="label">© My Digital School Annecy</div>
     </footer>
 
-    <script src="./projet.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>

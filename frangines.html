@@ -4,39 +4,46 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Les Frangines — Création de supports print</title>
-    <link
-      href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300&family=Space+Mono:wght@400;700&display=swap"
-      rel="stylesheet"
-    />
+    <link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Space+Mono:ital,wght@0,400;0,700;1,400&amp;display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="./style.css" />
     <link rel="stylesheet" href="./projet.css" />
+    <script>document.documentElement.classList.add("js");</script>
   </head>
   <body>
     <div class="cursor" id="cursor"></div>
 
     <!-- NAV -->
     <nav>
-      <a href="./index.html" class="nav-logo">LP</a>
-      <ul class="nav-links">
-        <li><a href="./index.html#about">À propos</a></li>
-        <li><a href="./index.html#skills">Compétences</a></li>
-        <li><a href="./index.html#projects">Projets</a></li>
-      </ul>
-      <a href="./index.html#contact" class="nav-cta">Contact</a>
+      <a href="./index.html" class="nav-logo" aria-label="Laura Pelaz, accueil">LP</a>
+      <button class="nav-menu" id="menu-btn" aria-expanded="false" aria-controls="menu">
+        <span class="nav-menu-label">Menu</span><span class="nav-plus"></span>
+      </button>
     </nav>
+    <div class="menu" id="menu" inert>
+      <ul class="menu-liens">
+        <li><a href="./index.html#projects">Projets</a></li>
+        <li><a href="./index.html#skills">Compétences</a></li>
+        <li><a href="./index.html#about">À propos</a></li>
+        <li><a href="./index.html#contact">Contact</a></li>
+      </ul>
+      <div class="menu-bas">
+        <a href="mailto:laura.pelaz74@gmail.com">laura.pelaz74@gmail.com</a>
+        <a href="tel:+33768268980">07.68.26.89.80</a>
+        <span>Haute-Savoie (74)</span>
+      </div>
+    </div>
 
     <!-- ① HERO BANNIÈRE -->
     <section class="projet-hero">
       <div class="projet-hero-img">
         <img
-          src="./frangines/MOCKUP_AFFICHE_CARROUSEL.png"
+          src="./img/frangines-affiche.jpg" width="2000" height="1333"
           alt="Les Frangines"
         />
         <div class="projet-hero-gradient"></div>
       </div>
       <div class="projet-hero-content">
         <div class="projet-hero-eyebrow">
-          <span class="dot"></span>
           <span>Print · Identité visuelle</span>
         </div>
         <h1 class="projet-hero-title">Les Frangines</h1>
@@ -44,7 +51,7 @@
     </section>
 
     <!-- ② MARQUEE LOGO -->
-    <div class="logo-marquee-section">
+    <div class="logo-marquee-section" style="background: #000">
       <div class="logo-marquee-track">
         <span class="logo-item"
           ><img
@@ -153,19 +160,19 @@
       <div class="projet-gallery">
         <div class="gallery-item">
           <img
-            src="./frangines/MOCKUP_AFFICHE_CARROUSEL.png"
+            src="./img/frangines-affiche.jpg" width="2000" height="1333"
             alt="Les Frangines — Carrousel"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./frangines/GRID_CARTE_CARROUSEL_V2.png"
+            src="./img/frangines-carte.jpg" width="2000" height="1500"
             alt="Les Frangines — Carte des cafés"
           />
         </div>
         <div class="gallery-item">
           <img
-            src="./frangines/MOCKUP_CHEQUE_V2.png"
+            src="./img/frangines-cheque.jpg" width="2000" height="1333"
             alt="Les Frangines — Chèque"
           />
         </div>
@@ -175,7 +182,6 @@
       <div class="projet-info">
         <div class="projet-info-inner">
           <div class="info-eyebrow">
-            <span class="info-dot"></span>
             <span>Projet client</span>
           </div>
 
@@ -187,8 +193,6 @@
             <span class="info-tag">Illustrator</span>
             <span class="info-tag">InDesign</span>
           </div>
-
-          <div class="info-divider"></div>
 
           <div class="info-block">
             <div class="info-block-label">Le projet</div>
@@ -221,8 +225,6 @@
             </p>
           </div>
 
-          <div class="info-divider"></div>
-
           <div class="info-specs">
             <div class="info-spec-row">
               <span class="spec-label">Client</span>
@@ -238,8 +240,6 @@
             </div>
           </div>
 
-          <div class="info-divider"></div>
-
           <a href="./index.html#projects" class="info-back">
             ← Retour aux projets
           </a>
@@ -247,18 +247,25 @@
       </div>
     </div>
 
+    <!-- PROJET SUIVANT -->
+    <a href="./projet.html" class="projet-suivant sombre">
+      <div><span class="label">Projet suivant</span><strong>Art'xelle</strong></div>
+      <img src="./img/artxelle-box.jpg" alt="" width="2000" height="1466" loading="lazy" />
+    </a>
+
     <!-- FOOTER -->
     <footer>
       <div class="footer-logo">Laura <span>Pelaz</span></div>
       <div class="footer-links">
-        <a href="./index.html#about">À propos</a>
-        <a href="./index.html#skills">Compétences</a>
         <a href="./index.html#projects">Projets</a>
+        <a href="./index.html#skills">Compétences</a>
+        <a href="./index.html#about">À propos</a>
         <a href="./index.html#contact">Contact</a>
       </div>
-      <div class="footer-copy">© My Digital School Annecy</div>
+      <div class="label">Designer Graphique &amp; Web</div>
+      <div class="label">© My Digital School Annecy</div>
     </footer>
 
-    <script src="./projet.js"></script>
+    <script src="./script.js"></script>
   </body>
 </html>
